@@ -355,10 +355,11 @@ export default function Portfolio() {
             <h2 className="section-title" style={{ marginBottom: "16px" }}>Intrigued? Let's Connect</h2>
             <p style={{ color: M.dim, marginBottom: "40px", fontSize: "15px" }}>Graduating May 2027. Open to full-time roles starting in 2027, research, and cool projects.</p>
             <div style={{ display: "flex", gap: "16px", justifyContent: "center", flexWrap: "wrap" }}>
-              <LiquidButton href="mailto:neerajk2@uwm.edu">Email ↗</LiquidButton>
-              <LiquidButton href="https://www.linkedin.com/in/gourilakshmineerajkumar" external>LinkedIn ↗</LiquidButton>
-              <LiquidButton href={`${import.meta.env.BASE_URL}resume/Gourilakshmi_Neerajkumar_Resume.pdf`} download="Gourilakshmi_Neerajkumar_Resume.pdf">Resume (1 page) ↓</LiquidButton>
-              <LiquidButton href={`${import.meta.env.BASE_URL}resume/Gourilakshmi_Neerajkumar_CV.pdf`} download="Gourilakshmi_Neerajkumar_CV.pdf">Full CV ↓</LiquidButton>
+              <LiquidButton href="mailto:neerajk2@uwm.edu">Email</LiquidButton>
+              <LiquidButton href="https://www.linkedin.com/in/gourilakshmineerajkumar" external>LinkedIn</LiquidButton>
+              <LiquidButton href="https://github.com/s4ig0n" external>GitHub</LiquidButton>
+              <LiquidButton href={`${import.meta.env.BASE_URL}resume/Gourilakshmi_Neerajkumar_Resume.pdf`} download="Gourilakshmi_Neerajkumar_Resume.pdf">Resume</LiquidButton>
+              <LiquidButton href={`${import.meta.env.BASE_URL}resume/Gourilakshmi_Neerajkumar_CV.pdf`} download="Gourilakshmi_Neerajkumar_CV.pdf">Full CV</LiquidButton>
             </div>
           </FadeIn>
         </div>
